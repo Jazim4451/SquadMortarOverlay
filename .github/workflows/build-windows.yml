@@ -1,3 +1,4 @@
+# Build workflow for the screenshot hotkey fix (2026-12-12)
 name: Build Windows EXE
 
 on:
